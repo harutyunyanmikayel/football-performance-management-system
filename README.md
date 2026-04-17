@@ -5,10 +5,10 @@ Requirements:
 - PostgreSQL
 - psql command-line tool
 
-Setup instructions:
+Setup instructions:  
 
-Step 1. createdb fpms	(creates database)
-Step 2. psql fpms < DDL.sql	(Initializes the database schema)
-Step 3. psql fpms < DML.sql	(Inserts initial data)
-Step 4. psql fpms < DQL.sql	(Runs queries)
-Step 5. python app.py	(Start the application)
+Step 1. createdb fpms	(creates database)  
+Step 2. psql fpms < DDL.sql	(Initializes the database schema)  
+Step 3. psql fpms < DML.sql	(Inserts initial data)  
+Step 4. psql fpms < DQL.sql	(Runs queries)  
+Step 5. python app.py	(Start the application)  
